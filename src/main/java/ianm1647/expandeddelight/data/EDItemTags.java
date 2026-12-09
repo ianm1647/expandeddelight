@@ -15,7 +15,6 @@ import net.minecraft.world.item.Items;
 import net.minecraft.world.level.block.Block;
 import net.neoforged.neoforge.common.Tags;
 import net.neoforged.neoforge.common.data.ExistingFileHelper;
-import vectorwing.farmersdelight.common.tag.CommonTags;
 import vectorwing.farmersdelight.common.tag.ModTags;
 
 import javax.annotation.Nullable;
@@ -147,7 +146,7 @@ public class EDItemTags extends ItemTagsProvider {
         tag(Tags.Items.FOODS)
                 .addTag(EDCommonTags.FOODS_CHEESE)
                 .addTag(EDCommonTags.FOODS_GOAT_CHEESE);
-        tag(CommonTags.FOODS_MILK)
+        tag(Tags.Items.DRINKS_MILK)
                 .add(EDItems.GOAT_MILK_BUCKET.get())
                 .add(EDItems.GOAT_MILK_BOTTLE.get());
         //seeds
